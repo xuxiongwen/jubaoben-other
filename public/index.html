@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>其他聚宝盆</title>
+<title>聚宝盆</title>
 <style>
 :root{
  --bg:#f4f7f5;--surface:#ffffff;--surface2:#eef3f0;--text:#1c2b26;--mut:#71837b;
@@ -575,7 +575,7 @@ $("expBtn").onclick=()=>{
    .map(t=>[t.date,t.ledger==="life"?"生活":"生意",t.type==="income"?"收入":"支出",t.category,t.account,t.amount,t.note||""])];
  const csv="\ufeff"+rows.map(r=>r.map(x=>`"${String(x).replaceAll('"','""')}"`).join(",")).join("\n");
  const a=document.createElement("a");
- a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));a.download="其他聚宝盆.csv";a.click();
+ a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));a.download="聚宝盆.csv";a.click();
  toast("已导出 CSV");
 };
 function parseCsvLine(line){
